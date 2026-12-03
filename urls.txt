@@ -1,0 +1,5 @@
+https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+https://www.w3schools.com/w3css/img_lights.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Big_buck_bunny_720p_5mb.webm
+https://commons.wikimedia.org/wiki/Special:FilePath/Big_Buck_Bunny_-_closing_credits.webm
+https://commons.wikimedia.org/wiki/Special:FilePath/nonexistent_file_xyz.jpg
